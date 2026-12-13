@@ -16,8 +16,9 @@
 
 ## 下载
 
-- 最新版：[Releases](../../releases/latest)
-- 直链下载：[shiying-2.0.apk](https://github.com/khokanvenkat104-max/shiying/releases/download/v2.0.0/shiying-2.0.apk)
+- 仓库内直接下载：[app/shiying-2.0.apk](app/shiying-2.0.apk)（点右上角 Download 原文件）
+- Release 下载：[Releases](../../releases/latest)
+- 直链：[shiying-2.0.apk](https://github.com/khokanvenkat104-max/shiying/raw/main/app/shiying-2.0.apk)
 
 ### 校验
 
